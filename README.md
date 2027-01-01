@@ -4,7 +4,7 @@ Gói dữ liệu để app Dẫn Đường trên Android chạy không cần m�
 
 **Trong app:** ☰ → Dữ liệu Việt Nam trong máy. App tự hỏi kho này xem có gói mới không rồi tải về.
 
-**Tải bằng tay:** lấy tệp `goi-viet-nam.zip` ở [bản mới nhất](../../releases/latest), chép vào máy, đừng giải nén, rồi bấm **Nạp từ tệp trong máy**.
+**Tải bằng tay:** vào nhánh [`du-lieu`](../../tree/du-lieu), mở thư mục có ngày mới nhất, tải đủ cả 10 tệp về máy. Giữ nguyên tên, đừng ghép hay giải nén, rồi trong app bấm **Nạp từ tệp trong máy** và chọn cả 10 tệp.
 
 Dữ liệu do cộng đồng đóng góp nên có chỗ thiếu hoặc cũ. Luôn lái xe theo biển báo thực tế.
 
